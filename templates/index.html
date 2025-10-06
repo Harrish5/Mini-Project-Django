@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>LOGIN</h1>
+    {{ error }}
+    <form action="" method="POST">
+        {% csrf_token %}
+        <input type="text" placeholder="Username" name="username">
+        <br>
+        <input type="text" placeholder="Password" name="password">
+        <input type="submit" value="Login">
+    </form>
+    <a href="verify">Forgot Password?</a>
+    <br>
+    <p>Are you new user?<a href="signup">SignUp</a></p>
+</body>
+</html>
